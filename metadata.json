@@ -1,0 +1,6 @@
+{
+  "name": "My Daily Bible Reading 2027",
+  "description": "Offline bilingual Tigrinya & English Bible reading plan for 2027 with all 52 weeks and 364 readings, daily reflections, progress tracking, catch-up, and prayer journal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

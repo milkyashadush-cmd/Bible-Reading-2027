@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle halo ring -->
+    <path
+        android:pathData="M54,28 A26,26 0 1,1 53.99,28 Z"
+        android:fillColor="#22E2B768" />
+    <!-- Open Bible book silhouette in warm cream -->
+    <path
+        android:pathData="M54,48 C48,44 37,43 29,46 L29,72 C37,69 48,70 54,74 C60,70 71,69 79,72 L79,46 C71,43 60,44 54,48 Z"
+        android:fillColor="#FFF8EE" />
+    <!-- Book spine shadow -->
+    <path
+        android:pathData="M53,48 L55,48 L55,74 L53,74 Z"
+        android:fillColor="#FFD4B47A" />
+    <!-- Sacred golden bookmark ribbon -->
+    <path
+        android:pathData="M65,45.5 L70,45.5 L70,63 L67.5,60 L65,63 Z"
+        android:fillColor="#FFC9943E" />
+    <!-- Bold Ethiopian-inspired cross rising above the open book -->
+    <path
+        android:pathData="M51.5,24 L56.5,24 L56.5,31.5 L64,31.5 L64,36.5 L56.5,36.5 L56.5,45.5 L51.5,45.5 L51.5,36.5 L44,36.5 L44,31.5 L51.5,31.5 Z"
+        android:fillColor="#FFE7BC70" />
+    <!-- Small subtle page lines on left page -->
+    <path
+        android:pathData="M34,53 L48,54.5 L48,56.5 L34,55 Z M34,59 L48,60.5 L48,62.5 L34,61 Z M34,65 L45,66.2 L45,68.2 L34,67 Z"
+        android:fillColor="#551F4B43" />
+</vector>
